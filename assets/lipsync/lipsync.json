@@ -1,0 +1,693 @@
+{
+    "schema_version": "1.0",
+    "audio": {
+        "file": "default_speaker_sample.mp3",
+        "duration": 13.528,
+        "sample_rate": 24000,
+        "channels": 1
+    },
+    "settings": {
+        "time_unit": "seconds",
+        "lip_sync_mode": "vowel",
+        "default_mouth": "closed",
+        "consonant_policy": "anticipate_vowel",
+        "overlap_policy": "next_wins"
+    },
+    "timeline": [
+        {
+            "start": 1.0,
+            "end": 1.1,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        },
+        {
+            "start": 1.1,
+            "end": 1.318392,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "m",
+            "vowel_start": 0.194007
+        },
+        {
+            "start": 1.318392,
+            "end": 1.408298,
+            "mouth": "closed",
+            "phoneme": "N",
+            "speaker_id": 3,
+            "vowel_start": 0.318392
+        },
+        {
+            "start": 1.408298,
+            "end": 1.637603,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 0.444798
+        },
+        {
+            "start": 1.637603,
+            "end": 2.079253,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        },
+        {
+            "start": 2.079253,
+            "end": 2.293495,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "y",
+            "vowel_start": 1.16572
+        },
+        {
+            "start": 2.293495,
+            "end": 2.368857,
+            "mouth": "closed",
+            "phoneme": "cl",
+            "speaker_id": 3,
+            "vowel_start": 1.293495
+        },
+        {
+            "start": 2.368857,
+            "end": 2.510298,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "h",
+            "vowel_start": 1.441295
+        },
+        {
+            "start": 2.510298,
+            "end": 2.597245,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "vowel_start": 1.510298
+        },
+        {
+            "start": 2.597245,
+            "end": 2.736258,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 1.650853
+        },
+        {
+            "start": 2.736258,
+            "end": 2.881229,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 1.789387
+        },
+        {
+            "start": 2.881229,
+            "end": 3.134992,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "d",
+            "vowel_start": 1.929964
+        },
+        {
+            "start": 3.134992,
+            "end": 3.234992,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        },
+        {
+            "start": 3.218667,
+            "end": 3.568667,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": null
+        },
+        {
+            "start": 3.568667,
+            "end": 3.668667,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        },
+        {
+            "start": 3.668667,
+            "end": 3.808152,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 0.157095
+        },
+        {
+            "start": 3.808152,
+            "end": 4.039906,
+            "mouth": "e",
+            "phoneme": "e",
+            "speaker_id": 3,
+            "consonant": "s",
+            "vowel_start": 0.327357
+        },
+        {
+            "start": 4.039906,
+            "end": 4.107483,
+            "mouth": "closed",
+            "phoneme": "N",
+            "speaker_id": 3,
+            "vowel_start": 0.471239
+        },
+        {
+            "start": 4.107483,
+            "end": 4.231329,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 0.572712
+        },
+        {
+            "start": 4.231329,
+            "end": 4.412665,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "j",
+            "vowel_start": 0.760344
+        },
+        {
+            "start": 4.412665,
+            "end": 4.490478,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "vowel_start": 0.843998
+        },
+        {
+            "start": 4.490478,
+            "end": 4.629265,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "r",
+            "vowel_start": 0.960425
+        },
+        {
+            "start": 4.629265,
+            "end": 4.756201,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 1.127661
+        },
+        {
+            "start": 4.756201,
+            "end": 4.949568,
+            "mouth": "e",
+            "phoneme": "e",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 1.249633
+        },
+        {
+            "start": 4.949568,
+            "end": 5.027025,
+            "mouth": "closed",
+            "phoneme": "N",
+            "speaker_id": 3,
+            "vowel_start": 1.380901
+        },
+        {
+            "start": 5.027025,
+            "end": 5.187646,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "j",
+            "vowel_start": 1.53508
+        },
+        {
+            "start": 5.187646,
+            "end": 5.284927,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "vowel_start": 1.618979
+        },
+        {
+            "start": 5.284927,
+            "end": 5.386485,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "vowel_start": 1.71626
+        },
+        {
+            "start": 5.386485,
+            "end": 5.521525,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "ch",
+            "vowel_start": 1.90062
+        },
+        {
+            "start": 5.521525,
+            "end": 5.684321,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "g",
+            "vowel_start": 2.006382
+        },
+        {
+            "start": 5.684321,
+            "end": 5.818008,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "ts",
+            "vowel_start": 2.196719
+        },
+        {
+            "start": 5.818008,
+            "end": 5.962204,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 2.302384
+        },
+        {
+            "start": 5.962204,
+            "end": 6.144441,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "j",
+            "vowel_start": 2.492808
+        },
+        {
+            "start": 6.144441,
+            "end": 6.225378,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "vowel_start": 2.575774
+        },
+        {
+            "start": 6.225378,
+            "end": 6.395231,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "y",
+            "vowel_start": 2.717228
+        },
+        {
+            "start": 6.395231,
+            "end": 6.457213,
+            "mouth": "closed",
+            "phoneme": "cl",
+            "speaker_id": 3,
+            "vowel_start": 2.826564
+        },
+        {
+            "start": 6.457213,
+            "end": 6.594143,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 2.942652
+        },
+        {
+            "start": 6.594143,
+            "end": 6.754504,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 3.08991
+        },
+        {
+            "start": 6.754504,
+            "end": 6.90346,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "y",
+            "vowel_start": 3.257459
+        },
+        {
+            "start": 6.90346,
+            "end": 6.99299,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "vowel_start": 3.334793
+        },
+        {
+            "start": 6.99299,
+            "end": 7.198671,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "b",
+            "vowel_start": 3.493441
+        },
+        {
+            "start": 7.198671,
+            "end": 7.574615,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        },
+        {
+            "start": 7.574615,
+            "end": 7.751887,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 4.092702
+        },
+        {
+            "start": 7.751887,
+            "end": 7.899026,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "b",
+            "vowel_start": 4.239338
+        },
+        {
+            "start": 7.899026,
+            "end": 8.001072,
+            "mouth": "i",
+            "phoneme": "I",
+            "speaker_id": 3,
+            "consonant": "sh",
+            "vowel_start": 4.370342
+        },
+        {
+            "start": 8.001072,
+            "end": 8.143912,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 4.511154
+        },
+        {
+            "start": 8.143912,
+            "end": 8.323006,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "g",
+            "vowel_start": 4.638938
+        },
+        {
+            "start": 8.323006,
+            "end": 8.39032,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "vowel_start": 4.754339
+        },
+        {
+            "start": 8.39032,
+            "end": 8.581416,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "sh",
+            "vowel_start": 4.909071
+        },
+        {
+            "start": 8.581416,
+            "end": 8.751337,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "z",
+            "vowel_start": 5.085536
+        },
+        {
+            "start": 8.751337,
+            "end": 8.82749,
+            "mouth": "closed",
+            "phoneme": "N",
+            "speaker_id": 3,
+            "vowel_start": 5.18267
+        },
+        {
+            "start": 8.82749,
+            "end": 8.951287,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "d",
+            "vowel_start": 5.292312
+        },
+        {
+            "start": 8.951287,
+            "end": 9.154818,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "m",
+            "vowel_start": 5.452845
+        },
+        {
+            "start": 9.154818,
+            "end": 9.227642,
+            "mouth": "closed",
+            "phoneme": "N",
+            "speaker_id": 3,
+            "vowel_start": 5.586151
+        },
+        {
+            "start": 9.227642,
+            "end": 9.360466,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "g",
+            "vowel_start": 5.713553
+        },
+        {
+            "start": 9.360466,
+            "end": 9.501437,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "j",
+            "vowel_start": 5.857005
+        },
+        {
+            "start": 9.501437,
+            "end": 9.658441,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "ts",
+            "vowel_start": 6.017429
+        },
+        {
+            "start": 9.658441,
+            "end": 9.76367,
+            "mouth": "i",
+            "phoneme": "I",
+            "speaker_id": 3,
+            "consonant": "sh",
+            "vowel_start": 6.127647
+        },
+        {
+            "start": 9.76367,
+            "end": 9.961798,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "ts",
+            "vowel_start": 6.306586
+        },
+        {
+            "start": 9.961798,
+            "end": 10.089163,
+            "mouth": "e",
+            "phoneme": "e",
+            "speaker_id": 3,
+            "vowel_start": 6.393131
+        },
+        {
+            "start": 10.089163,
+            "end": 10.200224,
+            "mouth": "e",
+            "phoneme": "e",
+            "speaker_id": 3,
+            "vowel_start": 6.520496
+        },
+        {
+            "start": 10.200224,
+            "end": 10.32826,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "vowel_start": 6.631557
+        },
+        {
+            "start": 10.32826,
+            "end": 10.414312,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "vowel_start": 6.759593
+        },
+        {
+            "start": 10.414312,
+            "end": 10.57061,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "h",
+            "vowel_start": 6.932537
+        },
+        {
+            "start": 10.57061,
+            "end": 10.665382,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "vowel_start": 7.001943
+        },
+        {
+            "start": 10.665382,
+            "end": 10.843362,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "s",
+            "vowel_start": 7.193992
+        },
+        {
+            "start": 10.843362,
+            "end": 10.937766,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "vowel_start": 7.274695
+        },
+        {
+            "start": 10.937766,
+            "end": 11.106335,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "ky",
+            "vowel_start": 7.4544
+        },
+        {
+            "start": 11.106335,
+            "end": 11.218478,
+            "mouth": "u",
+            "phoneme": "u",
+            "speaker_id": 3,
+            "consonant": "k",
+            "vowel_start": 7.597197
+        },
+        {
+            "start": 11.218478,
+            "end": 11.364256,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "g",
+            "vowel_start": 7.703923
+        },
+        {
+            "start": 11.364256,
+            "end": 11.529824,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "h",
+            "vowel_start": 7.876341
+        },
+        {
+            "start": 11.529824,
+            "end": 11.652325,
+            "mouth": "i",
+            "phoneme": "i",
+            "speaker_id": 3,
+            "consonant": "j",
+            "vowel_start": 8.024234
+        },
+        {
+            "start": 11.652325,
+            "end": 11.854561,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "m",
+            "vowel_start": 8.151039
+        },
+        {
+            "start": 11.854561,
+            "end": 11.904223,
+            "mouth": "closed",
+            "phoneme": "cl",
+            "speaker_id": 3,
+            "vowel_start": 8.285894
+        },
+        {
+            "start": 11.904223,
+            "end": 12.034111,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "t",
+            "vowel_start": 8.389475
+        },
+        {
+            "start": 12.034111,
+            "end": 12.187378,
+            "mouth": "o",
+            "phoneme": "o",
+            "speaker_id": 3,
+            "consonant": "n",
+            "vowel_start": 8.521381
+        },
+        {
+            "start": 12.187378,
+            "end": 12.442694,
+            "mouth": "a",
+            "phoneme": "a",
+            "speaker_id": 3,
+            "consonant": "d",
+            "vowel_start": 8.670026
+        },
+        {
+            "start": 12.442694,
+            "end": 12.542694,
+            "mouth": "closed",
+            "phoneme": null,
+            "speaker_id": 3
+        }
+    ],
+    "metadata": {
+        "tts_engine": "VOICEVOX",
+        "tts_engine_version": "0.16.0",
+        "generated_at": "2026-12-03T09:48:42.264939+00:00",
+        "source_text": "みんな、やっほーなのだ！\n2026年11月24日火曜日、株式会社ずんだもん技術室エーアイ放送局が始まったのだ！",
+        "speech_start": 1.0,
+        "speech_end": 12.528667
+    }
+}

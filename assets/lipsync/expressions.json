@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "events": [
+    { "time": 0.0, "expression": "非表示" },
+    { "time": 2.35, "expression": "通常" },
+    { "time": 5.8, "expression": "非表示" },
+    { "time": 6.5, "expression": "にこ" },
+    { "time": 12.0, "expression": "非表示" }
+  ]
+}
